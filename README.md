@@ -1,6 +1,6 @@
 # MobileNetV2
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/MobileNetV2/blob/main/notebooks/experiment.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/MobileNetV2/blob/main/notebooks/MobileNetV2_Experiment.ipynb)
 
 ## Overview
 
@@ -9,7 +9,7 @@ Classifies images with a compact convolutional architecture designed for efficie
 - **Task:** Efficient image classification
 - **Pretrained checkpoint:** `torchvision MobileNetV2 with ImageNet-1K pretrained weights`
 - **Training:** This project uses existing pretrained weights for inference. It does not train or fine-tune the model.
-- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/MobileNetV2/blob/main/notebooks/experiment.ipynb)
+- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/MobileNetV2/blob/main/notebooks/MobileNetV2_Experiment.ipynb)
 
 ## Run the experiment
 
